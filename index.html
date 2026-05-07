@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Mundo de Amor 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 💖 INTRO -->
+<div id="intro">
+  <h1>💖 Creé esto para ti</h1>
+  <p>Un mundo hecho con amor ❤️</p>
+  <button onclick="start()">Entrar</button>
+</div>
+
+<!-- HUD -->
+<div id="hud">💖 Monedas: 0</div>
+
+<!-- CANVAS -->
+<canvas id="game"></canvas>
+
+<!-- MENSAJES -->
+<div id="dialog"></div>
+
+<!-- CONTROLES MÓVILES -->
+<div id="controls">
+  <button ontouchstart="leftDown()" ontouchend="stop()">⬅</button>
+  <button ontouchstart="jump()">⤒</button>
+  <button ontouchstart="rightDown()" ontouchend="stop()">➡</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
